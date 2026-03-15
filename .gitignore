@@ -1,0 +1,10 @@
+# Raw HMD data (requires login to download)
+data/*.csv
+
+# Keep the data directory itself
+!data/.gitkeep
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
